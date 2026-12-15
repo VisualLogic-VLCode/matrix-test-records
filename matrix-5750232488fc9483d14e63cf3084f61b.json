@@ -1,0 +1,1 @@
+{"schema":"matrix.core.command-diagnostic.v1","error":"owned Matrix command failed: exit code: 1; output complete=true","stdoutPrefix":"","stderrPrefix":"matrix: ownership receipt does not name this native gateway and Worker scope\n","maxBytesPerStream":65536,"outputComplete":true}
